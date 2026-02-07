@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1770432538 source:e:\backup\mycloud4100\coding\cpp\projects\wbc_viewer\resource.rc
+
+1770436387 source:e:\backup\mycloud4100\coding\cpp\projects\wbc_viewer\wbc_viewer.cpp
+	<windows.h>
+	<commctrl.h>
+	<commdlg.h>
+	<shlwapi.h>
+	<shellapi.h>
+	<olectl.h>
+	<ole2.h>
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<time.h>
+	<wctype.h>
+
